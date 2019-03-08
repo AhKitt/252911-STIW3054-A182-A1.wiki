@@ -14,6 +14,6 @@ Welcome to the 252911-STIW3054-A182-A1 wiki!
 ![3](https://user-images.githubusercontent.com/37296225/54034448-d819bd00-41f1-11e9-90cd-fde969008d86.JPG)
 ![4](https://user-images.githubusercontent.com/37296225/54034449-d819bd00-41f1-11e9-87ae-0b9aa1b6668d.JPG)
 
-### Error Message : 
-![error](https://user-images.githubusercontent.com/37296225/54035073-6e021780-41f3-11e9-975f-7ea18c41e2a1.JPG)
+### Error Message(Wrong input) : 
+![error](https://user-images.githubusercontent.com/37296225/54035447-58412200-41f4-11e9-93ca-9e75a5989cb3.JPG)
 
