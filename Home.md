@@ -1,6 +1,6 @@
 Welcome to the 252911-STIW3054-A182-A1 wiki!
 
-**Youtube link :** [https://www.youtube.com/watch?v=mbNHcJp9XTI](youtube)
+**Youtube link :** [youtube](https://www.youtube.com/watch?v=mbNHcJp9XTI&t=1s)
 
 ## Class Diagram :  
 
